@@ -1,0 +1,17 @@
+﻿# IDE
+.idea/
+*.iml
+
+# Build output
+target/
+out/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
